@@ -5,4 +5,7 @@
     II. Stýri mótor er eins og DC mótor með inbyggðu stjórnarkerfi.  
     III. Það þarf bara að tengja snúrunar öfugt í mótorin.          
     IV. Tekur lítin straum og margfaldar hann.               
-    V. 
+    V. NPN hleypir rafmagni þegar það er rafstraumur en PNP hleypir rafmagni þegar það er enginn rafstraumur.   
+   
+2. Fylgdu Lesson 13. DC Motors og settu hann upp í TinkerCad.    
+
